@@ -1,0 +1,10 @@
+[package]
+name = "palm-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[workspace]
+members = ["tools/prc-builder", "tools/palm-linker"]
+resolver = "3"

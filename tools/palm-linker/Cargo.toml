@@ -1,0 +1,11 @@
+[package]
+name = "palm-linker"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+object = { version = "0.39.1", default-features = false, features = ["read", "std"] }
+palm-prc = { path = "../prc-builder" }
+
+[dev-dependencies]
+object = { version = "0.39.1", default-features = false, features = ["read", "std", "write"] }

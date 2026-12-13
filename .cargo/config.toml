@@ -1,0 +1,2 @@
+[target.m68k-unknown-none-elf]
+rustflags = ["-C", "target-cpu=M68000", "-C", "relocation-model=pic"]
